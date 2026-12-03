@@ -33,12 +33,19 @@ The official archives are:
 
 ## Packs
 
-| Release | Direction | Size (bytes) | Upstream | Upstream revision | License |
+| Release | Direction | Zip (bytes) | Upstream | Upstream revision | License |
 | --- | --- | --- | --- | --- | --- |
-| `opus-mt-en-zh-int8-v1` | English to Chinese | 82,482,780 | `Helsinki-NLP/opus-mt-en-zh` | `408d9bc410a388e1d9aef112a2daba955b945255` | Apache-2.0 |
-| `opus-mt-zh-en-int8-v1` | Chinese to English | 82,483,063 | `Helsinki-NLP/opus-mt-zh-en` | `cf109095479db38d6df799875e34039d4938aaa6` | CC-BY-4.0 |
+| `opus-mt-en-zh-int8-v2` | English to Chinese | 82,496,669 | `Helsinki-NLP/opus-mt-en-zh` | `408d9bc410a388e1d9aef112a2daba955b945255` | Apache-2.0 |
+| `opus-mt-zh-en-int8-v2` | Chinese to English | 82,496,952 | `Helsinki-NLP/opus-mt-zh-en` | `cf109095479db38d6df799875e34039d4938aaa6` | CC-BY-4.0 |
 
-Every pack is exactly five files:
+Each release carries ONE zip, because five separate assets per direction
+clutter the release page and make a manual download fiddly. The zip holds the
+five files below plus `LICENSE` and `NOTICE`; the app downloads only the zip,
+checks its SHA-256, extracts the five model files and verifies each against its
+own pin. The old `-v1` releases still have the five separate files; they are
+kept for history and are no longer used by the app.
+
+Inside the zip, a pack is exactly five files:
 
 | File | Bytes (en-zh) | SHA-256 (en-zh) | Bytes (zh-en) | SHA-256 (zh-en) |
 | --- | --- | --- | --- | --- |
@@ -48,8 +55,9 @@ Every pack is exactly five files:
 | `source.spm` | 806,435 | `5775ddc9e3ff2fae91554da56468ad35ff56edaba870fea74447bc7234bfdaa8` | 804,677 | `e27a3a1b539f4959ec72ea60e453f49156289f95d4e6000b29332efc45616203` |
 | `target.spm` | 804,600 | `81dc94efa84e4025ef38d25d5d07429fe41e3eb29d44003f1db6fe98487b0052` | 806,530 | `6a881f4717cd7265f53fea54fd3dc689c767c05338fac7a4590f3088cb2d7855` |
 
-The same numbers are pinned in Unisic's `src/translate/TranslationModels.cpp`;
-a file that does not match is rejected before CTranslate2 loads it.
+The same numbers are pinned in Unisic's `src/translate/TranslationModels.cpp`,
+together with the zip's own size and SHA-256; a file or archive that does not
+match is rejected before CTranslate2 loads it.
 
 ## Conversion
 
@@ -99,10 +107,12 @@ A published asset is never replaced. A changed model is a new tag with a
 2. Convert it with `scripts/convert-pack.sh <src3> <tgt3> <opus-date> <app-id>`.
    The script downloads the official archive, runs `ct2-opus-mt-converter`
    with int8, and prints the `catalog.json` entry with sizes and SHA-256 values.
-3. Create a release tag `<app-id>-int8-v1` (or `-v2` for a changed model) and
-   upload the five files plus `LICENSE` and `NOTICE`.
-4. Add the pack to `catalog.json` and to Unisic's pinned list. The app shows one
-   Settings row per pinned pack and needs no other model-specific code.
+3. Create a release tag `<app-id>-int8-v2` (bump the suffix for a changed
+   model) and upload ONE zip containing the five files plus `LICENSE` and
+   `NOTICE`.
+4. Add the pack, its zip size and SHA-256, and the inner file pins to
+   `catalog.json` and to Unisic's pinned list. The app shows one Settings row per
+   pinned pack and needs no other model-specific code.
 
 The current Unisic release supports `en-zh` and `zh-en`; the catalog is ready
 for more pairs, but each pair is about 82 MB and the app must know which pair a
@@ -110,12 +120,12 @@ source text and target language need.
 
 ## Download layout
 
-Unisic fetches a pack from the release tag that matches its direction:
+Unisic fetches the one zip from the release tag that matches its direction:
 
 ```text
-https://github.com/quantumblow/unisic-models/releases/download/opus-mt-en-zh-int8-v1/<file>
+https://github.com/quantumblow/unisic-models/releases/download/opus-mt-en-zh-int8-v2/opus-mt-en-zh-int8-v2.zip
 ```
 
 `UNISIC_TRANSLATION_MODEL_BASE` replaces the root for an operator mirror, which
-must serve `<base><id>/<file>` with `id` = `en-zh` or `zh-en`. The size and
+must serve `<base><id>/<zip>` with `id` = `en-zh` or `zh-en`. The size and
 SHA-256 pins do not change with the host.

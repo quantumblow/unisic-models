@@ -36,8 +36,9 @@
         "licenseNote": "The OPUS-MT-train README describes the pre-trained model collection as CC-BY-4.0; the model-specific Hugging Face card for Helsinki-NLP/opus-mt-en-zh declares Apache-2.0, which is recorded here."
       },
       "release": {
-        "tag": "opus-mt-en-zh-int8-v1",
-        "assetsBase": "https://github.com/quantumblow/unisic-models/releases/download/opus-mt-en-zh-int8-v1/"
+        "tag": "opus-mt-en-zh-int8-v2",
+        "assetsBase": "https://github.com/quantumblow/unisic-models/releases/download/opus-mt-en-zh-int8-v2/",
+        "legacyTag": "opus-mt-en-zh-int8-v1"
       },
       "conversion": {
         "tool": "ct2-transformers-converter",
@@ -45,7 +46,6 @@
         "quantization": "int8",
         "command": "ct2-transformers-converter --model Helsinki-NLP/opus-mt-en-zh --revision 408d9bc410a388e1d9aef112a2daba955b945255 --output_dir opus-mt-en-zh-int8 --quantization int8 --force"
       },
-      "totalBytes": 82482780,
       "files": [
         {
           "name": "config.json",
@@ -72,7 +72,13 @@
           "bytes": 804600,
           "sha256": "81dc94efa84e4025ef38d25d5d07429fe41e3eb29d44003f1db6fe98487b0052"
         }
-      ]
+      ],
+      "archive": {
+        "name": "opus-mt-en-zh-int8-v2.zip",
+        "bytes": 82496669,
+        "sha256": "17db846dbb0de4f6aa93e519be7ab35fbc0f4c47fe1f5536438de9bb6f89cf18"
+      },
+      "installedBytes": 82482780
     },
     {
       "id": "zh-en",
@@ -96,8 +102,9 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode"
       },
       "release": {
-        "tag": "opus-mt-zh-en-int8-v1",
-        "assetsBase": "https://github.com/quantumblow/unisic-models/releases/download/opus-mt-zh-en-int8-v1/"
+        "tag": "opus-mt-zh-en-int8-v2",
+        "assetsBase": "https://github.com/quantumblow/unisic-models/releases/download/opus-mt-zh-en-int8-v2/",
+        "legacyTag": "opus-mt-zh-en-int8-v1"
       },
       "conversion": {
         "tool": "ct2-transformers-converter",
@@ -105,7 +112,6 @@
         "quantization": "int8",
         "command": "ct2-transformers-converter --model Helsinki-NLP/opus-mt-zh-en --revision cf109095479db38d6df799875e34039d4938aaa6 --output_dir opus-mt-zh-en-int8 --quantization int8 --force"
       },
-      "totalBytes": 82483063,
       "files": [
         {
           "name": "config.json",
@@ -132,7 +138,13 @@
           "bytes": 806530,
           "sha256": "6a881f4717cd7265f53fea54fd3dc689c767c05338fac7a4590f3088cb2d7855"
         }
-      ]
+      ],
+      "archive": {
+        "name": "opus-mt-zh-en-int8-v2.zip",
+        "bytes": 82496952,
+        "sha256": "30a34df52551a0b92ea38f0fde28662bf24ea1868770c2b740796f4435b3d354"
+      },
+      "installedBytes": 82483063
     }
   ]
 }
