@@ -16,15 +16,24 @@
     {
       "id": "en-zh",
       "opusPair": "eng-zho",
-      "source": {"iso2": "en", "iso3": "eng", "name": "English"},
-      "target": {"iso2": "zh", "iso3": "zho", "name": "Chinese"},
+      "source": {
+        "iso2": "en",
+        "iso3": "eng",
+        "name": "English"
+      },
+      "target": {
+        "iso2": "zh",
+        "iso3": "zho",
+        "name": "Chinese"
+      },
       "upstream": {
         "hfRepo": "Helsinki-NLP/opus-mt-en-zh",
         "hfRevision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "officialZip": "https://object.pouta.csc.fi/Tatoeba-MT-models/eng-zho/opus-2020-07-17.zip",
         "officialZipBytes": 288947487,
         "license": "Apache-2.0",
-        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+        "licenseNote": "The OPUS-MT-train README describes the pre-trained model collection as CC-BY-4.0; the model-specific Hugging Face card for Helsinki-NLP/opus-mt-en-zh declares Apache-2.0, which is recorded here."
       },
       "release": {
         "tag": "opus-mt-en-zh-int8-v1",
@@ -38,18 +47,46 @@
       },
       "totalBytes": 82482780,
       "files": [
-        {"name": "config.json", "bytes": 223, "sha256": "8f6496adfc930cbfecbe8281112197705c488fab47d34b4829b06d7f478909af"},
-        {"name": "model.bin", "bytes": 79567635, "sha256": "327584c20bb83c7e89d595bcfa30b6ef3771c10816f707e892c4bbb1f808a8fb"},
-        {"name": "shared_vocabulary.json", "bytes": 1303887, "sha256": "37314a6abb25ed8f8497498aeeb31fcea98de892bf00ff7c2e8c966b26fe0b82"},
-        {"name": "source.spm", "bytes": 806435, "sha256": "5775ddc9e3ff2fae91554da56468ad35ff56edaba870fea74447bc7234bfdaa8"},
-        {"name": "target.spm", "bytes": 804600, "sha256": "81dc94efa84e4025ef38d25d5d07429fe41e3eb29d44003f1db6fe98487b0052"}
+        {
+          "name": "config.json",
+          "bytes": 223,
+          "sha256": "8f6496adfc930cbfecbe8281112197705c488fab47d34b4829b06d7f478909af"
+        },
+        {
+          "name": "model.bin",
+          "bytes": 79567635,
+          "sha256": "327584c20bb83c7e89d595bcfa30b6ef3771c10816f707e892c4bbb1f808a8fb"
+        },
+        {
+          "name": "shared_vocabulary.json",
+          "bytes": 1303887,
+          "sha256": "37314a6abb25ed8f8497498aeeb31fcea98de892bf00ff7c2e8c966b26fe0b82"
+        },
+        {
+          "name": "source.spm",
+          "bytes": 806435,
+          "sha256": "5775ddc9e3ff2fae91554da56468ad35ff56edaba870fea74447bc7234bfdaa8"
+        },
+        {
+          "name": "target.spm",
+          "bytes": 804600,
+          "sha256": "81dc94efa84e4025ef38d25d5d07429fe41e3eb29d44003f1db6fe98487b0052"
+        }
       ]
     },
     {
       "id": "zh-en",
       "opusPair": "zho-eng",
-      "source": {"iso2": "zh", "iso3": "zho", "name": "Chinese"},
-      "target": {"iso2": "en", "iso3": "eng", "name": "English"},
+      "source": {
+        "iso2": "zh",
+        "iso3": "zho",
+        "name": "Chinese"
+      },
+      "target": {
+        "iso2": "en",
+        "iso3": "eng",
+        "name": "English"
+      },
       "upstream": {
         "hfRepo": "Helsinki-NLP/opus-mt-zh-en",
         "hfRevision": "cf109095479db38d6df799875e34039d4938aaa6",
@@ -70,11 +107,31 @@
       },
       "totalBytes": 82483063,
       "files": [
-        {"name": "config.json", "bytes": 223, "sha256": "8f6496adfc930cbfecbe8281112197705c488fab47d34b4829b06d7f478909af"},
-        {"name": "model.bin", "bytes": 79567635, "sha256": "e4955858cae9542bef37424a9b79720e3db2f32501fe62264c0cd3eac6319777"},
-        {"name": "shared_vocabulary.json", "bytes": 1303998, "sha256": "acbf13516c56af2bb78ebdb770c2e4648fd8232ddd17af75298119cbfa7ee33d"},
-        {"name": "source.spm", "bytes": 804677, "sha256": "e27a3a1b539f4959ec72ea60e453f49156289f95d4e6000b29332efc45616203"},
-        {"name": "target.spm", "bytes": 806530, "sha256": "6a881f4717cd7265f53fea54fd3dc689c767c05338fac7a4590f3088cb2d7855"}
+        {
+          "name": "config.json",
+          "bytes": 223,
+          "sha256": "8f6496adfc930cbfecbe8281112197705c488fab47d34b4829b06d7f478909af"
+        },
+        {
+          "name": "model.bin",
+          "bytes": 79567635,
+          "sha256": "e4955858cae9542bef37424a9b79720e3db2f32501fe62264c0cd3eac6319777"
+        },
+        {
+          "name": "shared_vocabulary.json",
+          "bytes": 1303998,
+          "sha256": "acbf13516c56af2bb78ebdb770c2e4648fd8232ddd17af75298119cbfa7ee33d"
+        },
+        {
+          "name": "source.spm",
+          "bytes": 804677,
+          "sha256": "e27a3a1b539f4959ec72ea60e453f49156289f95d4e6000b29332efc45616203"
+        },
+        {
+          "name": "target.spm",
+          "bytes": 806530,
+          "sha256": "6a881f4717cd7265f53fea54fd3dc689c767c05338fac7a4590f3088cb2d7855"
+        }
       ]
     }
   ]

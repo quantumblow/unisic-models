@@ -15,6 +15,9 @@ published by the Helsinki-NLP group at the University of Helsinki, part of
   revision `408d9bc410a388e1d9aef112a2daba955b945255`
   Copyright the Helsinki-NLP group, University of Helsinki.
   Licensed under the Apache License, Version 2.0 (see `LICENSE`).
+  Note: the OPUS-MT-train README describes the pre-trained collection as
+  CC-BY-4.0; the model-specific Hugging Face card for this model declares
+  Apache-2.0, which is the license used here.
 
 - OPUS pair `zho-eng`, app id `zh-en`
   Official archive:

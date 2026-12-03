@@ -28,7 +28,7 @@ The official archives are:
 
 | App id | OPUS pair | Official archive | License |
 | --- | --- | --- | --- |
-| `en-zh` | `eng-zho` | [opus-2020-07-17.zip](https://object.pouta.csc.fi/Tatoeba-MT-models/eng-zho/opus-2020-07-17.zip), 288,947,487 bytes | Apache-2.0 |
+| `en-zh` | `eng-zho` | [opus-2020-07-17.zip](https://object.pouta.csc.fi/Tatoeba-MT-models/eng-zho/opus-2020-07-17.zip), 288,947,487 bytes | Apache-2.0 (Hugging Face model card; the OPUS-MT-train README describes the collection as CC-BY-4.0) |
 | `zh-en` | `zho-eng` | [opus-2020-07-17.zip](https://object.pouta.csc.fi/Tatoeba-MT-models/zho-eng/opus-2020-07-17.zip), 288,654,138 bytes | CC-BY-4.0 |
 
 ## Packs
