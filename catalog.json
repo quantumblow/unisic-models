@@ -37,8 +37,7 @@
       },
       "release": {
         "tag": "opus-mt-en-zh-int8-v2",
-        "assetsBase": "https://github.com/quantumblow/unisic-models/releases/download/opus-mt-en-zh-int8-v2/",
-        "legacyTag": "opus-mt-en-zh-int8-v1"
+        "assetsBase": "https://github.com/quantumblow/unisic-models/releases/download/opus-mt-en-zh-int8-v2/"
       },
       "conversion": {
         "tool": "ct2-transformers-converter",
@@ -103,8 +102,7 @@
       },
       "release": {
         "tag": "opus-mt-zh-en-int8-v2",
-        "assetsBase": "https://github.com/quantumblow/unisic-models/releases/download/opus-mt-zh-en-int8-v2/",
-        "legacyTag": "opus-mt-zh-en-int8-v1"
+        "assetsBase": "https://github.com/quantumblow/unisic-models/releases/download/opus-mt-zh-en-int8-v2/"
       },
       "conversion": {
         "tool": "ct2-transformers-converter",

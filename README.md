@@ -42,8 +42,8 @@ Each release carries ONE zip, because five separate assets per direction
 clutter the release page and make a manual download fiddly. The zip holds the
 five files below plus `LICENSE` and `NOTICE`; the app downloads only the zip,
 checks its SHA-256, extracts the five model files and verifies each against its
-own pin. The old `-v1` releases still have the five separate files; they are
-kept for history and are no longer used by the app.
+own pin. The `-v1` releases with five separate files have been removed; only
+the single-zip v2 releases are published.
 
 Inside the zip, a pack is exactly five files:
 
