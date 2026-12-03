@@ -1,0 +1,29 @@
+# NOTICE
+
+Unisic translation models
+<https://github.com/quantumblow/unisic-models>
+
+The model weights in the `opus-mt-en-zh-int8-v1` and
+`opus-mt-zh-en-int8-v1` releases are converted from the Opus-MT models
+published by the Helsinki-NLP group at the University of Helsinki:
+
+- `Helsinki-NLP/opus-mt-en-zh`
+  revision `408d9bc410a388e1d9aef112a2daba955b945255`
+  Copyright the Helsinki-NLP group, University of Helsinki.
+  Licensed under the Apache License, Version 2.0 (see `LICENSE`).
+
+- `Helsinki-NLP/opus-mt-zh-en`
+  revision `cf109095479db38d6df799875e34039d4938aaa6`
+  Copyright the Helsinki-NLP group, University of Helsinki.
+  Licensed under the Creative Commons Attribution 4.0 International License
+  (CC-BY-4.0), <https://creativecommons.org/licenses/by/4.0/legalcode>.
+  This repository redistributes the weights unmodified except for the
+  CTranslate2 int8 quantization described in `README.md`.
+
+The conversion was performed with CTranslate2, which is distributed under the
+MIT License, <https://github.com/OpenNMT/CTranslate2>.
+
+The SentencePiece models (`source.spm`, `target.spm`) come from the same
+upstream snapshots and are covered by the license of their model.
+
+Unisic itself is a separate work and is not covered by these model licenses.
