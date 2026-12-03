@@ -1,12 +1,35 @@
 # Unisic translation models
 
-CTranslate2 int8 conversions of the Helsinki-NLP Opus-MT Chinese-English pair,
-downloaded by Unisic's built-in translation engine. Unisic itself is at
+CTranslate2 int8 conversions of Helsinki-NLP OPUS-MT models, downloaded by
+Unisic's built-in translation engine. Unisic itself is at
 <https://github.com/quantumblow/unisic>.
 
 This repository carries model data only. It is a separate release stream on
 purpose: the Unisic beta updater reads the newest release of the application
 repository, and model assets must never be mistaken for an app release.
+
+The language pairs and naming follow
+[Helsinki-NLP/OPUS-MT-train](https://github.com/Helsinki-NLP/OPUS-MT-train).
+`catalog.json` is the machine-readable list; it records each pack's OPUS pair
+name, the official model archive, the Hugging Face revision, the license and
+every file hash. Add a pair there before adding a release.
+
+## Why this repository exists
+
+The official OPUS-MT downloads are Marian PyTorch archives (`model.npz`,
+`config.json`, `vocabulary.json`, `source.spm`, `target.spm`), not the
+CTranslate2 format. CTranslate2 cannot load them directly: a conversion step
+with Python and the CTranslate2 converter is required. Unisic has no Python or
+PyTorch runtime, so it downloads the converted int8 files from here at runtime.
+Every pack records the official archive and the exact Hugging Face revision it
+was converted from, so this is a conversion mirror, not a different model.
+
+The official archives are:
+
+| App id | OPUS pair | Official archive | License |
+| --- | --- | --- | --- |
+| `en-zh` | `eng-zho` | [opus-2020-07-17.zip](https://object.pouta.csc.fi/Tatoeba-MT-models/eng-zho/opus-2020-07-17.zip), 288,947,487 bytes | Apache-2.0 |
+| `zh-en` | `zho-eng` | [opus-2020-07-17.zip](https://object.pouta.csc.fi/Tatoeba-MT-models/zho-eng/opus-2020-07-17.zip), 288,654,138 bytes | CC-BY-4.0 |
 
 ## Packs
 
@@ -68,6 +91,22 @@ Each release attaches `LICENSE` and `NOTICE` next to the five model files.
 
 A published asset is never replaced. A changed model is a new tag with a
 `-v2` suffix, and the application pins change with it.
+
+## Adding a language pair
+
+1. Pick the OPUS pair name and its official archive from
+   `https://object.pouta.csc.fi/Tatoeba-MT-models/<src3>-<tgt3>/`.
+2. Convert it with `scripts/convert-pack.sh <src3> <tgt3> <opus-date> <app-id>`.
+   The script downloads the official archive, runs `ct2-opus-mt-converter`
+   with int8, and prints the `catalog.json` entry with sizes and SHA-256 values.
+3. Create a release tag `<app-id>-int8-v1` (or `-v2` for a changed model) and
+   upload the five files plus `LICENSE` and `NOTICE`.
+4. Add the pack to `catalog.json` and to Unisic's pinned list. The app shows one
+   Settings row per pinned pack and needs no other model-specific code.
+
+The current Unisic release supports `en-zh` and `zh-en`; the catalog is ready
+for more pairs, but each pair is about 82 MB and the app must know which pair a
+source text and target language need.
 
 ## Download layout
 

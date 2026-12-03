@@ -4,15 +4,22 @@ Unisic translation models
 <https://github.com/quantumblow/unisic-models>
 
 The model weights in the `opus-mt-en-zh-int8-v1` and
-`opus-mt-zh-en-int8-v1` releases are converted from the Opus-MT models
-published by the Helsinki-NLP group at the University of Helsinki:
+`opus-mt-zh-en-int8-v1` releases are converted from the OPUS-MT models
+published by the Helsinki-NLP group at the University of Helsinki, part of
+<https://github.com/Helsinki-NLP/OPUS-MT-train>:
 
-- `Helsinki-NLP/opus-mt-en-zh`
+- OPUS pair `eng-zho`, app id `en-zh`
+  Official archive:
+  <https://object.pouta.csc.fi/Tatoeba-MT-models/eng-zho/opus-2020-07-17.zip>
+  Hugging Face source: `Helsinki-NLP/opus-mt-en-zh`,
   revision `408d9bc410a388e1d9aef112a2daba955b945255`
   Copyright the Helsinki-NLP group, University of Helsinki.
   Licensed under the Apache License, Version 2.0 (see `LICENSE`).
 
-- `Helsinki-NLP/opus-mt-zh-en`
+- OPUS pair `zho-eng`, app id `zh-en`
+  Official archive:
+  <https://object.pouta.csc.fi/Tatoeba-MT-models/zho-eng/opus-2020-07-17.zip>
+  Hugging Face source: `Helsinki-NLP/opus-mt-zh-en`,
   revision `cf109095479db38d6df799875e34039d4938aaa6`
   Copyright the Helsinki-NLP group, University of Helsinki.
   Licensed under the Creative Commons Attribution 4.0 International License
